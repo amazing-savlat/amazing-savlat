@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Diyor</h1>
+<h1 align="center">Hi 👋, I'm Savlat</h1>
 <h3 align="center">Frontend Developer from Uzbekistan</h3>
 
 <p align="center">
