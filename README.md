@@ -57,8 +57,11 @@
   <img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white"/>
 </a>
 
-</p>
+<a href="https://kwork.ru/user/savlatuzakov" target="_blank">
+  <img src="https://img.shields.io/badge/Kwork-FFA500?style=for-the-badge&logoColor=white"/>
+</a>
 
+</p>
 ---
 
 ## 📌 Current Focus
