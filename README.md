@@ -38,6 +38,11 @@
 - Node.js
 - Git & GitHub
 - Figma
+- Python
+- Computer Vision
+- Bash
+- Linux
+
 
 ---
 
